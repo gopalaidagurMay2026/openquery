@@ -6,6 +6,21 @@ OpenQuery unifies free-tier cloud LLM providers (Groq, Google AI Studio, NVIDIA 
 
 ---
 
+## Prerequisites
+
+Before cloning and launching OpenQuery Studio, ensure the following tools are installed on your system:
+
+| Requirement | Minimum Version | Required For | Install Command / Link |
+| :--- | :--- | :--- | :--- |
+| **Git** | Any recent | Cloning the repository | [git-scm.com](https://git-scm.com) / `winget install Git.Git` |
+| **Python** | **3.10+** (with `pip` & `venv`) | FastAPI backend, `oq` CLI, Python SDK | [python.org](https://python.org) / `winget install Python.Python.3.12` |
+| **Node.js** | **18+** (with `npm`) | Next.js Web Studio (`:3000`) | [nodejs.org](https://nodejs.org) / `winget install OpenJS.NodeJS.LTS` |
+| **Ollama** *(Optional)* | Latest | Offline / local GPU or CPU inference | [ollama.com](https://ollama.com) |
+| **Docker** *(Optional)* | Docker Desktop / Engine | Containerized deployment (Option 2) | [docker.com](https://docker.com) |
+
+> **Linux (Ubuntu / Debian) Tip:** Ensure `python3-venv` is installed (`sudo apt update && sudo apt install -y python3-venv python3-pip nodejs npm git`) so `start.py` can create `.venv` automatically.
+
+
 ## Quick Start (Windows, macOS & Linux)
 
 ### Option 1: One-Command Launcher (No WSL or Docker Required)
