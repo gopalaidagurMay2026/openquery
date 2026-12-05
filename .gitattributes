@@ -1,0 +1,7 @@
+# Encrypt all .env files (API keys, secrets)
+*.env filter=git-crypt diff=git-crypt
+backend/.env filter=git-crypt diff=git-crypt
+frontend/.env filter=git-crypt diff=git-crypt
+
+# Keep .env.example as plain text (no secrets)
+*.env.example !filter !diff
